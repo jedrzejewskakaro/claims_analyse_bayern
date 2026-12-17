@@ -9,13 +9,13 @@ Dieses Projekt zeigt eine strukturierte Datenanalyse der Schadenabwicklung in de
 
 Daten (DSGVO)
 
-Da reale Versicherungsdaten strengen Datenschutzvorgaben (DSGVO) unterliegen, wurden für diese Analyse realitätsnahe syntetische Datensätze mit rund 30.000 Schadenfällen generiert. Sie bilden typische Strukturen aus Schadenstruktur, Schadenfrequenz, operativer Effizienz und Rechnungsprüfung ab.
+Da reale Versicherungsdaten strengen Datenschutzvorgaben (DSGVO) unterliegen, wurden für diese Analyse realitätsnahe synthetische Datensätze mit rund 30.000 Schadenfällen generiert. Sie bilden typische Strukturen aus Schadenstruktur, Schadenfrequenz, operativer Effizienz und Rechnungsprüfung ab.
 
 Verwendete Tools und Methoden
 
 - Python: pandas, numpy, scipy.stats, matplotlib, seaborn
 - PostgreSQL
-- Metohden: Datenvalidierung und -bereinigung, explorative Datenanalyse (EDA), Ausreißeranalyse (IQR), nicht-parametrische Korrelationsanalyse, Visualisierung
+- Methoden: Datenvalidierung und -bereinigung, explorative Datenanalyse (EDA), Ausreißeranalyse (IQR), nicht-parametrische Korrelationsanalyse, Visualisierung
 
 
 Wichtigste Schlussfolgerungen
