@@ -33,7 +33,7 @@ WITH schaeden_clean AS (
 	SELECT 
 		s.schaden_id,
 		s.vertrags_id,
-		MIN(r.dienstleister_id) AS dienstleister_id
+		MIN(r.dienstleister_id) AS dienstleister_id,
 		s.schadenort_stadt,
 		s.auszahlung_netto,
 		s.meldedatum
@@ -44,7 +44,7 @@ WITH schaeden_clean AS (
 		s.schaden_id, 
 		s.vertrags_id,
 		s.schadenort_stadt,
-		s.paid_amount_netto
+		s.auszahlung_netto
 ) 
 
 SELECT 
